@@ -1,0 +1,25 @@
+# ── Core ──
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# ── Database ──
+sqlalchemy[asyncio]
+asyncpg
+
+# ── Redis ──
+redis[hiredis]
+
+# ── OSS / S3 ──
+aioboto3
+
+# ── WebSocket ──
+websockets
+
+# ── Auth ──
+bcrypt
+PyJWT
+
+# ── Email ──
+aiosmtplib

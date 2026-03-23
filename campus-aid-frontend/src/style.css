@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── 全局手机端优化 ── */
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { font-size: 16px; }
+body { min-height: 100dvh; }
+
+/* ── Toast 动画 ── */
+.toast-enter-active { animation: toast-in 0.3s ease; }
+.toast-leave-active { animation: toast-out 0.25s ease; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes toast-out { from { opacity: 1; } to { opacity: 0; transform: translateY(-10px); } }
